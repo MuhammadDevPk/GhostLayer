@@ -7,7 +7,7 @@ let win;
 function createWindow() {
   win = new BrowserWindow({
     width: 450,
-    height: 400,
+    height: 50,
     frame: false,
     transparent: true,
     hasShadow: false,
